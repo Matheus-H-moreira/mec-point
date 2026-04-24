@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEC POINT - Protótipo Interativo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MEC POINT</div>
+        <nav>
+            <a onclick="showView('tela1')">INÍCIO</a>
+            <a onclick="showView('tela4')">SERVIÇOS</a>
+            <a onclick="showView('tela3')">FATURAS</a>
+            <a onclick="showView('tela2')">PERFIL</a>
+        </nav>
+        <div class="profile-icon" onclick="showView('tela2')">
+            <img src="https://ui-avatars.com/api/?name=Matheus+Augusto&background=FF6600&color=fff" alt="Perfil">
+        </div>
+    </header>
+
+    <main>
+        <div id="tela1" class="view active">
+            <div class="search-bar animate-item">
+                <input type="text" placeholder="Buscar placa, serviço ou cliente...">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+
+            <div class="header-agendamentos animate-item">
+                <h2>MEUS AGENDAMENTOS</h2>
+                <button class="btn-orange hover-scale"><i class="fa-solid fa-plus"></i> NOVO AGENDAMENTO</button>
+            </div>
+
+            <div class="swiper swiper-home animate-item">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card-servico">
+                            <div class="card-img"
+                                style="background-image: url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&q=80&w=600');">
+                            </div>
+                            <div class="card-info">
+                                <div class="card-info-header">
+                                    SERVIÇOS
+                                    <button class="btn-orange hover-scale" style="padding: 8px 15px; font-size: 12px;"
+                                        onclick="showView('tela5')">VER DETALHES <i
+                                            class="fa-solid fa-gear"></i></button>
+                                </div>
+                                <div class="info-grid">
+                                    <span>STATUS</span> <span class="value">AGUARDANDO <div
+                                            class="status-dot dot-green"></div></span>
+                                    <span>PLACA</span> <span class="value">QWX-7642</span>
+                                    <span>DATA INÍCIO</span> <span class="value">20/10/2026</span>
+                                    <span>MODELO</span> <span class="value">SUV PRETO</span>
+                                    <span>OBS</span> <span class="value">REVISÃO GERAL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-servico">
+                            <div class="card-img"
+                                style="background-image: url('https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&q=80&w=600');">
+                            </div>
+                            <div class="card-info">
+                                <div class="card-info-header">
+                                    SERVIÇOS
+                                    <button class="btn-orange hover-scale" style="padding: 8px 15px; font-size: 12px;"
+                                        onclick="showView('tela5')">VER DETALHES <i
+                                            class="fa-solid fa-gear"></i></button>
+                                </div>
+                                <div class="info-grid">
+                                    <span>STATUS</span> <span class="value">CONCLUÍDO <div class="status-dot dot-red">
+                                        </div></span>
+                                    <span>PLACA</span> <span class="value">XXX-9892</span>
+                                    <span>DATA INÍCIO</span> <span class="value">15/09/2026</span>
+                                    <span>MODELO</span> <span class="value">SEDAN BRANCO</span>
+                                    <span>OBS</span> <span class="value">TROCA DE ÓLEO</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+        <div id="tela2" class="view">
+            <div class="perfil-container animate-item">
+                <div class="avatar-lg">MA</div>
+                <h2>MATHEUS AUGUSTO ALVES GOVEIA<br>DAMIAO</h2>
+                <button class="btn-outline hover-scale"><i class="fa-solid fa-pen"></i> EDITAR PERFIL</button>
+
+                <div class="pill-row animate-item">
+                    <button class="pill-gray hover-scale">VEÍCULOS</button>
+                    <button class="pill-gray hover-scale">AGENDAMENTOS</button>
+                    <button class="pill-gray hover-scale">PAGOS</button>
+                    <button class="pill-gray hover-scale">NOTIFICAÇÕES</button>
+                </div>
+
+                <div class="garage-vitrine animate-item">
+                    <div class="car-thumb hover-scale"
+                        style="background-image: url('https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&q=80&w=400');">
+                    </div>
+                    <div class="car-thumb hover-scale"
+                        style="background-image: url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&q=80&w=400');">
+                    </div>
+                    <div class="car-thumb hover-scale"
+                        style="background-image: url('https://images.unsplash.com/photo-1503376710926-444458f2f216?auto=format&fit=crop&q=80&w=400');">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tela3" class="view">
+            <div class="fatura-layout">
+                <div class="fatura-left animate-item">
+                    <a class="back-arrow hover-scale" onclick="showView('tela1')"><i
+                            class="fa-solid fa-arrow-left"></i></a>
+                    <button class="pill-btn hover-scale">ALTERAR STATUS <i
+                            class="fa-solid fa-chevron-down"></i></button>
+                    <button class="pill-btn hover-scale" onclick="openModal()">ADICIONAR SERVIÇO <i
+                            class="fa-solid fa-plus"></i></button>
+                    <button class="pill-btn hover-scale">ALTERAR TIPO <i class="fa-solid fa-chevron-down"></i></button>
+                    <button class="pill-btn hover-scale">ADICIONAR IMAGEM <i class="fa-solid fa-image"></i></button>
+                    <button class="pill-btn btn-timeline hover-scale" onclick="showView('tela5')">VER TIMELINE <i
+                            class="fa-solid fa-chevron-right"></i></button>
+                    <div class="fatura-id">ID: 927837</div>
+                </div>
+
+                <div class="fatura-right animate-item">
+                    <h2>VALOR FINAL<br>R$ 2.155,00</h2>
+                    <p>PRAZO PREVISTO: 22/10/2026</p>
+                    <div class="descricao-box">
+                        <strong><i class="fa-solid fa-file-lines"></i> DESCRIÇÃO TÉCNICA</strong><br><br>
+                        Cliente informou que o veículo está desligando sozinho durante o uso. Constatado problema no
+                        alternador e necessidade de troca de correia. Barulho na roda dianteira direita resolvido com
+                        troca de pastilhas.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tela4" class="view">
+            <h2 class="chamados-title animate-item">GESTÃO DE CHAMADOS</h2>
+            <div class="panel-orange animate-item">
+                <h3><i class="fa-solid fa-list-check"></i> INFORMAÇÕES BÁSICAS</h3>
+                <div class="panel-light">
+                    <h4>PENDENTES</h4>
+
+                    <div class="chamado-item hover-scale">
+                        <div class="chamado-info">
+                            STATUS: <span class="val">AGUARDANDO</span><br>
+                            PLACA: <span class="val">QWX-7642</span><br>
+                            DESCRIÇÃO: <span class="val">REVISÃO GERAL</span>
+                        </div>
+                        <div class="color-bar bar-green"></div>
+                        <div class="chamado-carro">
+                            BYD SEAL<br>QWX-7642
+                            <div class="mini-thumb"
+                                style="background-image: url('https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&q=80&w=150');">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chamado-item hover-scale">
+                        <div class="chamado-info">
+                            STATUS: <span class="val">EM ANDAMENTO</span><br>
+                            PLACA: <span class="val">XXX-9892</span><br>
+                            DESCRIÇÃO: <span class="val">TROCA DE PASTILHAS</span>
+                        </div>
+                        <div class="color-bar bar-red"></div>
+                        <div class="chamado-carro">
+                            SUV PRETO<br>XXX-9892
+                            <div class="mini-thumb"
+                                style="background-image: url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&q=80&w=150');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tela5" class="view">
+            <h2 class="title-timeline animate-item">
+                <a class="back-arrow hover-scale" style="margin:0;" onclick="showView('tela1')"><i
+                        class="fa-solid fa-arrow-left"></i></a>
+                Detalhes Do Serviço
+            </h2>
+
+            <div class="timeline-layout">
+                <div class="timeline-left animate-item">
+                    <div class="timeline-step">
+                        <div class="step-title">10/10/2026 - SEU SERVIÇO FOI AGENDADO</div>
+                        <div style="display: flex; align-items: center;">
+                            <div class="step-card">
+                                <div>STATUS: AGENDADO<br>ESTAMOS AGUARDANDO A CHEGADA.</div>
+                            </div>
+                            <div class="btn-circle-edit hover-scale"><i class="fa-solid fa-pen"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-title">15/10/2026 - EM ANDAMENTO</div>
+                        <div style="display: flex; align-items: center;">
+                            <div class="step-card" style="justify-content: flex-start; gap: 15px;">
+                                <div class="mini-thumb"
+                                    style="background-image: url('https://images.unsplash.com/photo-1619682817481-e994891cd1f5?auto=format&fit=crop&q=80&w=150');">
+                                </div>
+                                <div>BYD SEAL<br>QWX-7642</div>
+                            </div>
+                            <div class="btn-circle-edit hover-scale"><i class="fa-solid fa-pen"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-title" style="color: var(--gray-mid);">18/10/2026 - QUASE FINALIZADO</div>
+                        <div class="step-card" style="height: 60px; opacity: 0.5;"></div>
+                    </div>
+                </div>
+
+                <div class="timeline-right animate-item">
+                    <div class="photo-placeholder"
+                        style="background-image: url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&q=80&w=600');">
+                    </div>
+                    <button class="btn-add-evento hover-scale"><i class="fa-solid fa-plus"></i></button>
+                    <div class="add-evento-label">ADICIONAR EVENTO</div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <div class="modal-overlay" id="addServiceModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Adicionar Novo Serviço</h3>
+                <i class="fa-solid fa-xmark close-modal" onclick="closeModal()"></i>
+            </div>
+            <div class="modal-body">
+                <input type="text" class="modal-input" placeholder="Nome do serviço (Ex: Alinhamento)">
+                <input type="number" class="modal-input" placeholder="Valor (R$)">
+                <button class="btn-orange hover-scale" style="width: 100%;" onclick="closeModal()">SALVAR
+                    SERVIÇO</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
